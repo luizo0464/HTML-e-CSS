@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testes</title>
+</head>
+<body>
+    <h1>imagens diâmicas e áudios</h1>
+    <h2>Imagens Dinâmicas</h2>
+    <p>Aqui temos um exemplo de imagem dinâmica com a tag <code>Picture</code></p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/img-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/img-m.png" type="image/png">
+        <img src="imagens/img-g.png" alt="">
+    </picture>
+    <h2>Outro teste com o source no min</h2>
+    <picture>
+        <source media="(min-width: 1050px)" srcset="imagens/img-g.png" type="image/png">
+        <source media="(min-width: 750px)" srcset="imagens/img-m.png" type="image/png">
+        <img src="imagens/img-p.png" alt="">
+    </picture>
+    <h2>Áudios</h2>
+    <p>podcast do Gustavo Guanabara</p>
+    <audio controls preload="metadata">
+        <source src="audios/guanacast-33.mp3" type="audio/mpeg">
+        <p>Não conseguimos carregar seu áudio</p>
+    </audio>
+
+</body>
+</html>

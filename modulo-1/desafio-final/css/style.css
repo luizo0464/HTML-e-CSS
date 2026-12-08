@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+h2{
+    color: white;
+}
+h3{
+    color: white;
+}
+h4{
+    color: white;
+}
+p{
+    color: white;
+}
+ol{
+    color: white;
+}
+li{color: white;}
+ul{color: white;}

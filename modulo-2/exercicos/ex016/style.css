@@ -1,0 +1,27 @@
+@charset "UTF-8"
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-image: linear-gradient(to left, #262626, #515151);
+}
+main{
+    background-color: white;
+    border-radius: 10px;
+    width: 600px;
+    margin: auto;
+    padding: 15px;
+    box-shadow: 5px 5px 10px #1b1b1b;
+}
+h1{
+    color: #DC0807;
+    text-shadow: 1px 1px 2px #6304048d;
+    text-align: center;
+}
+h2{
+    color: #1850BF;
+}
+p{
+    color: #262626;
+}
