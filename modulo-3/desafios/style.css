@@ -1,1 +1,61 @@
 @charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/*ID*/
+/*Classe*/
+section.normal{
+    background-color: white;
+    color: black;
+}
+section.imagem{
+    background-color: rgb(51, 51, 51);
+    color: white;
+}
+section.imagem > p{
+    background-color: rgba(0, 0, 0, 0.282);
+    width: 400px;
+}
+
+/*Global*/
+html, body{
+    background-color: darkgray;
+    min-height: 100vh;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}
+a:hover{
+    text-decoration: underline;
+    color: white ;
+}
+
+section{
+    padding: 10vh 0px 10vh 30px;
+    line-height: 2em;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+header > h1{
+    padding: 40px;
+    font-variant: small-caps;
+}
+header > p{
+    padding-bottom: 50px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
